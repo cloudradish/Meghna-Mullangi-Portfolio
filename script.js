@@ -157,17 +157,7 @@ document.querySelectorAll('.contact-card, .social-link').forEach(link => {
     });
 });
 
-document.querySelectorAll('.project-view-more').forEach(button => {
-    button.addEventListener('click', function() {
-        const modalId = this.dataset.modal;
-        const modal = document.getElementById(modalId);
 
-        if (modal) {
-            modal.hidden = false;
-            modal.classList.add('active');
-        }
-    });
-});
 
 document.querySelectorAll('.modal-close').forEach(button => {
     button.addEventListener('click', function() {
@@ -414,19 +404,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     });
 
-    // Close buttons
-    document.querySelectorAll('.modal-close').forEach(button => {
-
-        button.addEventListener('click', () => {
-            const modal = button.closest('.modal-overlay');
-
-            if (modal) {
-                modal.hidden = true;
-                document.body.style.overflow = '';
-            }
-        });
-
-    });
 
     // Close when clicking outside the modal
     document.querySelectorAll('.modal-overlay').forEach(modal => {

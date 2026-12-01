@@ -1249,7 +1249,7 @@ nav {
     color: #4ecdc4;
     font-weight: 600;
 }
-.popup-overlay {
+.modal-overlay {
     display: none;
     position: fixed;
     inset: 0;
@@ -1266,11 +1266,11 @@ nav {
     box-sizing: border-box;
 }
 
-.popup-overlay.active {
-    display: flex;
+.modal-overlay[hidden] {
+    display: none;
 }
 
-.popup-content {
+.modal-box {
     position: relative;
 
     width: 90%;
@@ -1299,7 +1299,7 @@ nav {
     animation: popupFade 0.3s ease;
 }
 
-.popup-close {
+.modal-close {
     position: absolute;
     top: 15px;
     right: 20px;
@@ -1314,12 +1314,12 @@ nav {
     transition: transform 0.3s ease;
 }
 
-.popup-close:hover {
+.modal-close:hover {
     transform: scale(1.2);
     color: #4ecdc4;
 }
 
-@keyframes popupFade {
+@keyframes modalFade {
     from {
         opacity: 0;
         transform: scale(0.9) translateY(20px);
