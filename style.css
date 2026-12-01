@@ -1237,7 +1237,7 @@ nav {
     100% { background-position: 300% 50%; }
 }
 
-.project-card-back {
+/* .project-card-back {
     transform: rotateY(180deg);
     display: flex;
     flex-direction: column;
@@ -1245,7 +1245,7 @@ nav {
     justify-content: center;
     padding: 2rem;
     gap: 1.5rem;
-}
+} */
 
 .project-link-btn {
     padding: 1rem 2rem;
