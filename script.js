@@ -157,6 +157,27 @@ document.querySelectorAll('.contact-card, .social-link').forEach(link => {
     });
 });
 
+document.querySelectorAll('.project-view-more').forEach(button => {
+    button.addEventListener('click', function() {
+        const modalId = this.dataset.modal;
+        const modal = document.getElementById(modalId);
+
+        if (modal) {
+            modal.hidden = false;
+            modal.classList.add('active');
+        }
+    });
+});
+
+document.querySelectorAll('.modal-close').forEach(button => {
+    button.addEventListener('click', function() {
+        const modal = this.closest('.modal-overlay');
+
+        modal.classList.remove('active');
+        modal.hidden = true;
+    });
+});
+
 // Particle animation enhancement
 /*    function createRandomParticles() {
     const hero = document.querySelector('.hero');
