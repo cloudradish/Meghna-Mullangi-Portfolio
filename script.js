@@ -371,3 +371,70 @@ document.addEventListener('DOMContentLoaded', () => {
         aboutObserver.observe(aboutRight);
     }
 });
+
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const projectButtons = document.querySelectorAll('.project-view-more');
+
+    projectButtons.forEach(button => {
+
+        button.addEventListener('click', () => {
+
+            const modalId = button.dataset.modal;
+            const modal = document.getElementById(modalId);
+
+            if (modal) {
+                modal.hidden = false;
+                document.body.style.overflow = 'hidden';
+            }
+
+        });
+
+    });
+
+    // Close buttons
+    document.querySelectorAll('.modal-close').forEach(button => {
+
+        button.addEventListener('click', () => {
+            const modal = button.closest('.modal-overlay');
+
+            if (modal) {
+                modal.hidden = true;
+                document.body.style.overflow = '';
+            }
+        });
+
+    });
+
+    // Close when clicking outside the modal
+    document.querySelectorAll('.modal-overlay').forEach(modal => {
+
+        modal.addEventListener('click', (event) => {
+
+            if (event.target === modal) {
+                modal.hidden = true;
+                document.body.style.overflow = '';
+            }
+
+        });
+
+    });
+
+    // Close using Escape key
+    document.addEventListener('keydown', (event) => {
+
+        if (event.key === 'Escape') {
+
+            document.querySelectorAll('.modal-overlay:not([hidden])')
+                .forEach(modal => {
+                    modal.hidden = true;
+                });
+
+            document.body.style.overflow = '';
+
+        }
+
+    });
+
+});
