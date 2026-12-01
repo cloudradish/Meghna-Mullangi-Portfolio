@@ -1244,6 +1244,11 @@ nav {
     padding: 2rem;
     gap: 1.5rem;
 } */
+.modal-tba {
+    margin-top: 1rem;
+    color: #4ecdc4;
+    font-weight: 600;
+}
 
 .project-link-btn {
     padding: 1rem 2rem;
