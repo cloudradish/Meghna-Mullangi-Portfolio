@@ -1271,7 +1271,7 @@ nav {
     width: 90%;
     max-width: 500px;
 
-    max-height: 500vh;
+    max-height: 200vh;
     overflow-y: auto;
 
     background: #151515;
