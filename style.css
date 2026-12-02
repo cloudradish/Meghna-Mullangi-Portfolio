@@ -1269,7 +1269,7 @@ nav {
 .modal-box  {
     position: center;
     width: 90%;
-    max-width: 500px;
+    max-width: 900px;
 
     max-height: 200vh;
     overflow-y: auto;
